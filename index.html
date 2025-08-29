@@ -1,0 +1,155 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Import Tailwind compilé -->
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+  <!-- HEADER -->
+  <header class="flex items-center justify-between p-2 bg-gray-800 text-white relative">
+  <!-- Logo -->
+  <img class="w-15 h-10 rounded-full md:w-40 md:h-25" src="logo.png" alt="">
+
+  <!-- Bloc titre + nav -->
+  <div class="flex flex-col items-center flex-1">
+    <h1 class="text-3xl font-bold md:text-6xl text-center">
+      Découverte de tailwind
+    </h1>
+    <!-- NAV desktop -->
+    <nav id="nav" class="hidden md:block mt-2 md:mt-4">
+      <ul class="flex flex-col md:flex-row gap-2 md:gap-8 md:text-lg">
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">A propos</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Conteneur burger pour positionner le menu mobile -->
+  <div class="relative md:hidden">
+    <button id="burger" class="p-2">☰</button>
+
+    <!-- Menu mobile positionné par rapport au burger -->
+    <nav id="nav-mobile" class="hidden absolute top-full right-0 mt-6 bg-gray-700 text-white rounded-lg w-48 overflow-hidden transform scale-y-0 origin-top-right transition-transform duration-300 z-10">
+      <ul class="flex flex-col gap-2 p-2">
+        <li><a href="#" class="block px-2 py-1 hover:bg-gray-600 rounded">Accueil</a></li>
+        <li><a href="#" class="block px-2 py-1 hover:bg-gray-600 rounded">A propos</a></li>
+        <li><a href="#" class="block px-2 py-1 hover:bg-gray-600 rounded">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <!-- TITRE -->
+  <h2 class="text-2xl font-bold md:text-4xl text-blue-600 text-center mt-4">
+    Je test tailwind depuis ce matin et au final j'aime bien !
+  </h2>
+
+  <!-- GRID DE CARTES -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center m-10">
+    <div class="card bg-white shadow-lg rounded-xl p-4 space-y-4 opacity-0 translate-y-4 transition duration-700">
+      <h2 class="text-2xl font-bold">Titre de la carte</h2>
+      <p class="text-gray-600">Contenu de la carte de présentation personnelle</p>
+      <button class="btn bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-800">Bouton de la carte</button>
+    </div>
+    <div class="card bg-white shadow-lg rounded-xl p-4 space-y-4 opacity-0 translate-y-4 transition duration-700">
+      <h2 class="text-2xl font-bold">Titre de la carte</h2>
+      <p class="text-gray-600">Contenu de la carte de présentation personnelle</p>
+      <button class="btn bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-800">Bouton de la carte</button>
+    </div>
+    <div class="card bg-white shadow-lg rounded-xl p-4 space-y-4 opacity-0 translate-y-4 transition duration-700">
+      <h2 class="text-2xl font-bold">Titre de la carte</h2>
+      <p class="text-gray-600">Contenu de la carte de présentation personnelle</p>
+      <button class="btn bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-800">Bouton de la carte</button>
+    </div>
+    <div class="card bg-white shadow-lg rounded-xl p-4 space-y-4 opacity-0 translate-y-4 transition duration-700">
+      <h2 class="text-2xl font-bold">Titre de la carte</h2>
+      <p class="text-gray-600">Contenu de la carte de présentation personnelle</p>
+      <button class="btn bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-800">Bouton de la carte</button>
+    </div>
+    <div class="card bg-white shadow-lg rounded-xl p-4 space-y-4 opacity-0 translate-y-4 transition duration-700">
+      <h2 class="text-2xl font-bold">Titre de la carte</h2>
+      <p class="text-gray-600">Contenu de la carte de présentation personnelle</p>
+      <button class="btn bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-800">Bouton de la carte</button>
+    </div>
+    <div class="card bg-white shadow-lg rounded-xl p-4 space-y-4 opacity-0 translate-y-4 transition duration-700">
+      <h2 class="text-2xl font-bold">Titre de la carte</h2>
+      <p class="text-gray-600">Contenu de la carte de présentation personnelle</p>
+      <button class="btn bg-blue-600 text-white rounded-lg px-4 py-2 hover:bg-blue-800">Bouton de la carte</button>
+    </div>
+  </div>
+
+  <!-- BLOC ANIMÉ -->
+  <div class="bg-blue-100 shadow-lg rounded-xl p-4 space-y-4 m-4">
+    <h2 class="text-2xl md:text-4xl text-center underline decoration-blue-500">
+      Ceci est un bouton animé, quelques changements sont fait au survol
+    </h2>
+    <div class="flex justify-center">
+      <button 
+        class="relative bg-blue-600 text-white rounded-lg px-6 py-3 
+               transition-all duration-300 ease-in-out
+               hover:bg-blue-400 hover:rounded-full hover:px-8 overflow-hidden group">
+        <span class="block transition-opacity duration-300 group-hover:opacity-0">
+          Bouton animé
+        </span>
+        <span class="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          Nouveau texte au hover
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="text-center text-gray-600 mt-4">
+      &copy; 2025 Maïs. Tous droits reservé.
+    </p>
+  </footer>
+
+  <!-- SCRIPT JS -->
+  <script>
+    // --- MENU BURGER MOBILE ---
+    const burger = document.getElementById("burger");
+    const navMobile = document.getElementById("nav-mobile");
+
+    burger.addEventListener("click", () => {
+      if (navMobile.classList.contains("hidden")) {
+        navMobile.classList.remove("hidden");
+        navMobile.offsetHeight; // force reflow pour animation
+        navMobile.classList.remove("scale-y-0");
+        navMobile.classList.add("scale-y-100");
+      } else {
+        navMobile.classList.remove("scale-y-100");
+        navMobile.classList.add("scale-y-0");
+        setTimeout(() => navMobile.classList.add("hidden"), 300);
+      }
+    });
+
+    // --- ANIMATION DES CARTES AU SCROLL ---
+    const cards = document.querySelectorAll(".card");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove("opacity-0", "translate-y-4");
+          entry.target.classList.add("opacity-100", "translate-y-0");
+        }
+      });
+    }, { threshold: 0.2 });
+
+    cards.forEach(card => observer.observe(card));
+
+    // --- EFFET "CLICK" SUR LES BOUTONS ---
+    const buttons = document.querySelectorAll(".btn");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.classList.add("scale-95");
+        setTimeout(() => btn.classList.remove("scale-95"), 150);
+      });
+    });
+  </script>
+</body>
+</html>
